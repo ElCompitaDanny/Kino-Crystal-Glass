@@ -6,7 +6,7 @@
 
 ## Instalar / Install
 
-En Kino: **Plugins ▸ Agregar**, escribe / type: `ElCompitaDanny/kino-plugin-theme-crystal`.
+En Kino: **Plugins ▸ Agregar**, escribe / type: `ElCompitaDanny/Kino-Crystal-Glass`.
 Luego activa el tema en **Ajustes ▸ App ▸ Apariencia**.
 
 Requiere Kino 0.9.87 o posterior (`apiVersion` 26); recomendado 0.9.93.
