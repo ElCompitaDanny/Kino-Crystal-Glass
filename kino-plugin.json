@@ -1,11 +1,11 @@
 {
   "id": "theme-crystal",
   "name": "Crystal",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Crystal: tema rediseñado e inspirado en Liquid Glass de Apple (cápsulas de vidrio translúcido de alto brillo, esquinas continuas muy redondeadas, bordes especulares blancos-hielo, foco luminoso etéreo y logotipo kino con lente de cristal). No oficial. / Crystal: redesigned theme inspired by Apple Liquid Glass (high-gloss translucent glass capsules, super-rounded continuous corners, crisp ice-white specular rims, ethereal focus glow and glass-lens kino logo). Unofficial.",
+  "description": "Crystal: tema inspirado en Liquid Glass de Apple con cápsulas translúcidas, bordes blancos-hielo, foco etéreo y logo kino con lente de cristal. No oficial. / Crystal: Apple Liquid Glass-inspired theme with translucent glass capsules, ice-white rims and glass-lens kino logo. Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -25,7 +25,7 @@
         "surface": "#162338",
         "surfaceHigh": "#263854",
         "textPrimary": "#FFFFFF",
-        "textSecondary": "#CBD8EB",
+        "textSecondary": "#D9E4F5",
         "focus": "#FFFFFF",
         "onFocus": "#07101E",
         "outline": "#5C769E",
@@ -243,6 +243,34 @@
           "railItemRadius": 22
         },
         "surfaces": {
+          "button": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#4C8EE6",
+                "#1D5AB8"
+              ],
+              "angle": 180
+            },
+            "stroke": {
+              "width": 1.5,
+              "color": "#DCEBFF"
+            }
+          },
+          "buttonGhost": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#3A527A",
+                "#223352"
+              ],
+              "angle": 180
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#A3C2EB"
+            }
+          },
           "rail": {
             "fill": {
               "type": "gradient",
@@ -274,6 +302,17 @@
               "color": "#CFE3FF",
               "radius": 18,
               "alpha": 0.52
+            }
+          },
+          "focus": {
+            "stroke": {
+              "width": 2,
+              "color": "#FFFFFF"
+            },
+            "glow": {
+              "color": "#DCEBFF",
+              "radius": 18,
+              "alpha": 0.5
             }
           },
           "hero": {
@@ -341,6 +380,25 @@
             "stroke": {
               "width": 1,
               "color": "#A3C2EB"
+            }
+          },
+          "navActive": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#5477AD",
+                "#314B75"
+              ],
+              "angle": 180
+            },
+            "stroke": {
+              "width": 1.5,
+              "color": "#FFFFFF"
+            },
+            "glow": {
+              "color": "#CFE3FF",
+              "radius": 16,
+              "alpha": 0.48
             }
           },
           "card": {

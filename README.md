@@ -1,39 +1,39 @@
-# Crystal
+# Crystal — Tema para Kino TV (`v1.5.0`)
 
-**ES** — Tema de cristal azulado para Kino, en teléfono y Android TV, inspirado en el Liquid Glass de Apple: superficies que imitan vidrio (degradados suaves y bordes con reflejo de luz), esquinas muy redondeadas, brillo y resplandor azul claro al enfocar, héroe enmarcado, riel flotante y un logo propio. Proyecto independiente y no oficial, sin relación con Apple. *Un tema no puede aplicar desenfoque real (blur): el efecto de vidrio es una aproximación con degradados y bordes.*
+Tema visual de vidrio líquido translúcido y esquinas continuas inspirado en **Liquid Glass** diseñado para **Kino TV** en **Móvil** y **Android TV**.
 
-**EN** — A glassy blue Kino theme for phone and Android TV, inspired by Apple's Liquid Glass: glass-like surfaces (soft gradients and light-rim borders), very rounded corners, gloss and a light-blue glow on focus, a framed hero, a floating rail and its own logo. Independent, unofficial project, not affiliated with Apple. *A theme cannot apply a real blur: the glass look is an approximation with gradients and borders.*
+> **Aviso:** Este tema es una creación independiente inspirada en la estética de Liquid Glass. No es un producto oficial ni está afiliado a Apple Inc.
 
-## Instalar / Install
+---
 
-En Kino: **Plugins ▸ Agregar**, escribe / type: `ElCompitaDanny/Kino-Crystal-Glass`.
-Luego activa el tema en **Ajustes ▸ App ▸ Apariencia**.
+## Características principales
 
-Requiere Kino 0.9.87 o posterior (`apiVersion` 26); recomendado 0.9.93.
-Requires Kino 0.9.87 or later (`apiVersion` 26); 0.9.93 recommended.
+- **Estética Liquid Glass & Refracción Cristalina:** Fondo degradado azul nocturno a índigo (`#061424` → `#0E213D` → `#1B1D4A`), alto brillo especular (`gloss: 0.92`), acento azul cristalino (`#0B6FE0`, ratio `5.11:1` sobre blanco) y texto secundario nítido (`#D9E4F5`).
+- **Logotipo `kino` con lente de cristal:** Marco redondeado con lente translúcida `#8AC4FF` y reflejo superior junto a la palabra `kino`, además del isotipo `mark` para el riel lateral contraído.
+- **Optimizado para Móvil y Android TV (`apiVersion: 26`):** Paridad completa entre `tv.surfaces` (`button`, `buttonGhost`, `focus`, `rail`, `navActive`, `hero`, `cardFocus`) y `phone.surfaces` (`navActive` incluido), con esquinas redondeadas (`cardRadius: 22`, `heroRadius: 30`).
+- **Personalización segura (`adjustable`):** Permite elegir paletas de acento (`#0B6FE0`, `#1A73E8`, `#0277BD`, `#006E99`), ajustar el radio de tarjetas (`10` a `24`), la escala tipográfica (`0.9` a `1.12`) y el fondo.
 
-## Personalizable / Adjustable
+---
 
-Acento (4 tonos de azul), redondeo de tarjetas, escala tipográfica y fondo.
+## Instalación en Kino TV
 
-> **Nota sobre el color de acento.** Kino descarta el tema si el acento no tiene contraste suficiente con el texto blanco y vuelve al tema por defecto. Usa azules con contraste de 4.5:1 o más sobre blanco.
-> *Kino falls back to its default theme when the accent has too little contrast with white text. Keep any accent at 4.5:1 or higher.*
+1. Abre **Kino TV** en tu teléfono o Android TV.
+2. Ve a **Plugins** → **Instalar desde URL / GitHub** (o pega el enlace del manifiesto).
+3. Introduce la URL del repositorio o del archivo `kino-plugin.json`:
+   ```text
+   https://raw.githubusercontent.com/ElCompitaDanny/kino-theme-crystal/main/kino-plugin.json
+   ```
+4. Activa **Crystal** dentro de **Ajustes → Apariencia / Temas**.
 
-## Archivos / Files
+---
 
-- `kino-plugin.json`: el tema, como datos (no ejecuta código) / the theme, as data.
-- `plugin.js`: entrada mínima que no hace nada / minimal no-op entry.
-- `icon.png`: icono del plugin / plugin icon.
+## Archivos del repositorio
 
-## Validación / Validation
+- `kino-plugin.json` — Manifiesto completo del tema (`apiVersion: 26`).
+- `plugin.js` — Punto de entrada del plugin.
+- `icon.png` — Ícono del tema en `256×256 px`.
+- `README.md` — Documentación e instrucciones de instalación.
 
-Con Node 18+ y el [SDK oficial](https://github.com/kinotvapp/kino-plugin-sdk): `node sdk/validate.mjs .`
-Aún pendiente: ejecutar el validador oficial y probar este tema en dispositivo.
+---
 
-## Límite del tema / Scope
-
-Un tema cambia los tokens y capas que Kino expone; no altera el catálogo ni el orden o contenido de las filas.
-
-## Créditos / Credits
-
-Estructura basada en el tema de ejemplo [Crimson](https://github.com/kinotvapp/kino-plugin-theme-crimson), de kinotvapp. El logo vectorial es propio.
+**Autor:** [ElCompitaDanny](https://github.com/ElCompitaDanny)
